@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:08:23.718Z",
+  "updated": "2026-11-30T03:37:03.863Z",
   "days": {
     "2026-11-16": {
       "速界": {
@@ -514,6 +514,43 @@
       "二猫云": {
         "ok": false,
         "ms": 447,
+        "code": 0,
+        "note": "fetch failed",
+        "host": "safvsf.erercatbiu.ink"
+      }
+    },
+    "2026-11-30": {
+      "速界": {
+        "ok": true,
+        "ms": 512,
+        "code": 200,
+        "note": "",
+        "host": "avbiu.azjstq.xyz"
+      },
+      "可信云": {
+        "ok": true,
+        "ms": 584,
+        "code": 200,
+        "note": "",
+        "host": "sygzfd.kexintztz2.xyz"
+      },
+      "一翻云": {
+        "ok": true,
+        "ms": 631,
+        "code": 200,
+        "note": "",
+        "host": "wp01.yifanaff.com"
+      },
+      "宝可梦加速器": {
+        "ok": true,
+        "ms": 842,
+        "code": 200,
+        "note": "",
+        "host": "web4.52pokemon.cc"
+      },
+      "二猫云": {
+        "ok": false,
+        "ms": 521,
         "code": 0,
         "note": "fetch failed",
         "host": "safvsf.erercatbiu.ink"
