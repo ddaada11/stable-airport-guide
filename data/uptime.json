@@ -1,43 +1,6 @@
 {
-  "updated": "2027-01-01T02:59:12.172Z",
+  "updated": "2027-01-02T02:47:23.880Z",
   "days": {
-    "2026-12-01": {
-      "速界": {
-        "ok": true,
-        "ms": 644,
-        "code": 200,
-        "note": "",
-        "host": "avbiu.azjstq.xyz"
-      },
-      "可信云": {
-        "ok": true,
-        "ms": 710,
-        "code": 200,
-        "note": "",
-        "host": "sygzfd.kexintztz2.xyz"
-      },
-      "一翻云": {
-        "ok": true,
-        "ms": 730,
-        "code": 200,
-        "note": "",
-        "host": "wp01.yifanaff.com"
-      },
-      "宝可梦加速器": {
-        "ok": true,
-        "ms": 1217,
-        "code": 200,
-        "note": "",
-        "host": "web4.52pokemon.cc"
-      },
-      "二猫云": {
-        "ok": false,
-        "ms": 532,
-        "code": 0,
-        "note": "fetch failed",
-        "host": "safvsf.erercatbiu.ink"
-      }
-    },
     "2026-12-03": {
       "速界": {
         "ok": true,
@@ -1106,6 +1069,43 @@
       "二猫云": {
         "ok": false,
         "ms": 316,
+        "code": 0,
+        "note": "fetch failed",
+        "host": "safvsf.erercatbiu.ink"
+      }
+    },
+    "2027-01-02": {
+      "速界": {
+        "ok": true,
+        "ms": 543,
+        "code": 200,
+        "note": "",
+        "host": "avbiu.azjstq.xyz"
+      },
+      "可信云": {
+        "ok": true,
+        "ms": 642,
+        "code": 200,
+        "note": "",
+        "host": "sygzfd.kexintztz2.xyz"
+      },
+      "一翻云": {
+        "ok": true,
+        "ms": 658,
+        "code": 200,
+        "note": "",
+        "host": "wp01.yifanaff.com"
+      },
+      "宝可梦加速器": {
+        "ok": true,
+        "ms": 965,
+        "code": 200,
+        "note": "",
+        "host": "web4.52pokemon.cc"
+      },
+      "二猫云": {
+        "ok": false,
+        "ms": 450,
         "code": 0,
         "note": "fetch failed",
         "host": "safvsf.erercatbiu.ink"
